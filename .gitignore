@@ -1,0 +1,25 @@
+
+# === Added by upload script ===
+# Environments & Secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies & Virtual Environments
+node_modules/
+venv/
+.venv/
+myvenv/
+env/
+__pycache__/
+*.pyc
+
+# Build outputs
+target/
+build/
+dist/
+.next/
+out/
+*.class
+*.jar
+*.war
